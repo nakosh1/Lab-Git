@@ -204,7 +204,7 @@ int main()
     {
         cout << endl << "1 - input from keyboard" << endl
              << "2 - input from file" << endl
-             << "0 - exit" << endl << "Choice: ";
+             << "0 - exit program" << endl << "Choice: ";
         string choice, fileName;
         if (!(cin >> choice) || choice == "0")
         {
